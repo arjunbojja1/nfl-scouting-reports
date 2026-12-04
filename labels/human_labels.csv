@@ -1,0 +1,101 @@
+id,draft_year,position,sentence,polarity,category,notes
+1,2017,RB,He was was named a 2016 team captain as the only redshirt junior but Alabama suspensions and 2014 arrest for driving without a learner's permit raise character concerns.,weakness,character,"Mixed: named team captain, but suspensions/arrest are the main point"
+2,2021,ILB,He shows good awareness in underneath coverage.,strength,technique,
+3,2016,WR,Miller is one of the most decorated players in the 2016 class.,strength,production,
+4,2019,DE,Gary is capable of converting speed to power as a pass-rusher but is still too raw with his technique and array of moves.,weakness,technique,Mixed (strength/weakness); also touches on athleticism
+5,2018,CB,"Yiadom also is an effective jammer on punt return units, which increases his value.",strength,other,
+6,2021,WR,He also lacks ideal twitchiness after the catch.,weakness,athleticism,
+7,2019,CB,Mullen's ball skills are better than his ball production indicates and he does a solid job on 50-50 balls.,strength,technique,"Touches on production, but the main point is the quality of his ball skills."
+8,2021,ILB,"He has some power at the point of attack, but he has short arms and gets stuck on too many blocks when reached.",weakness,size,Mixed (has power); also touches on athleticism and block-shedding technique
+9,2018,P,He's got the leg strength to flip the field and he tends to get good hang times on his kicks.,strength,athleticism,
+10,2017,FB,He has battled through some minor leg injuries throughout his career.,weakness,injury,"Minor injuries, slightly borderline"
+11,2021,WR,"He has some upside as a route runner, but he's a little tight and caught a lot of quick hitters.",weakness,technique,"Mixed: mentions upside, but focuses on route-running limitations"
+12,2016,DT,"Robinson's raw ability is undeniable, and he appears unblockable at times.",strength,projection,Also touches on athleticism and technique
+13,2021,CB,He's frequently asked to cover the opponent's best receiver so he plays on the inside and the outside.,neutral,other,
+14,2016,QB,"Sudfeld can be inconsistent with ball placement and decision making, but he's a big, strong-armed QB that flashes anticipatory accuracy and sneaky pocket mobility.",weakness,technique,"Mixed: Inconsistency outweighs positives (size, arm strength, mobility, accuracy)."
+15,2019,TE,He grades out as one of the top tight ends in the class and projects as a Day 2 pick.,strength,projection,
+16,2020,S,"We don't have an official 40-time, but he closes well and looks to have the potential to develop into a center fielder based on tape.",strength,projection,Second category: athleticism (closing speed); missing 40-time
+17,2018,DT,McKenzie displays above-average first-step quickness and the ability to knock blockers back on contact.,strength,athleticism,Touches on technique (knocking blockers back)
+18,2020,CB,"His size raises concerns about his ability to match up on the outside, but he's physical in press coverage, and he plays bigger than his size.",weakness,size,"Mixed: size is a concern, but also plays bigger than his size (technique/athleticism)"
+19,2020,OT,He does show good initial pop if he lands his punch but needs to be more consistent with hand placement.,weakness,technique,Mixed (good pop); also touches on technique
+20,2019,OG,He's a college left tackle that projects as an NFL guard.,neutral,projection,
+21,2018,DE,He grades out as a rotational backup left defensive end with the versatility to kick inside on obvious passing downs.,strength,projection,
+22,2021,CB,He has good length for his frame and he has excellent timing breaking up passes.,strength,size,Covers size and technique
+23,2019,RB,He's an above-average route runner with experience lining up wide and in the slot.,strength,technique,
+24,2018,OG,"However, he has excellent length (34"" arms) and tends to push defenders out of their lanes when he's unable to stay in front.",weakness,size,Mixed (excellent length); also touches on technique (staying in front)
+25,2016,P,Kaser projects as a late round to undrafted free agent.,weakness,projection,
+26,2021,DT,He is a massive interior run-stopper who occupies multiple blockers and flashes the ability to split double-teams.,strength,technique,Also touches on size.
+27,2019,QB,"He has average zip on intermediate throws but can drive the ball vertically, although it requires full-body effort.",weakness,technique,"Mixed: average zip (weakness) vs. vertical drive (strength), but effort needed tempers the strength"
+28,2020,WR,His timed top-end speed is a borderline red flag.,weakness,athleticism,
+29,2020,RB,He has experience lining up wide and in the slot.,neutral,other,
+30,2018,DE,"While he needs to flesh out his pass-rush moves and improve his ability to counter, he does have the violent hands, bend and change-of-direction skills to get there.",strength,technique,"Mixed: needs improvement, but has tools (hands, bend, agility)"
+31,2021,QB,He's at his best when the initial play breaks down and when he gets on the move.,weakness,technique,Also touches on athleticism (mobility)
+32,2018,QB,Rudolph grades out as a backup/fringe starter and is a likely Day 2 pick.,neutral,projection,
+33,2016,CB,key-VAR-eee Russell has 3 years of starting experience (37 career starts) but has not put together a full season since 2013.,weakness,production,"Mixed: starts are positive, but the injury/availability issue is the main point"
+34,2016,TE,"While he doesn't have an elite trait he an intriguing physical tool box due to his size, athleticism and strength as a blocker to develop into a functional Y at the next level.",strength,projection,"Touches on size, athleticism, and strength (all positive attributes)"
+35,2021,RB,"He's a little tight, and the tape raises questions regarding long speed.",weakness,athleticism,
+36,2019,OG,Bars grades out as a reserve guard with the tools to quickly develop into a starter.,strength,projection,
+37,2016,DE,"However, while he has quality speed to power ability as an edge rusher, he may struggle to become an impact rusher at the NFL level due to lack of height and initial quickness.",weakness,athleticism,"Mixed: speed/power is a plus, but lack of quickness is the main concern"
+38,2021,WR,Wallace lacks ideal size but plays strong and has good top-end speed.,strength,athleticism,"Mixed (size is a weakness, but speed is a strength)."
+39,2021,OT,He has the quickness and length to handle speed off the edge.,strength,athleticism,Also touches on size
+40,2017,PK,"He's got good leg strength and showed much improved accuracy last year, but he wasn't nearly as accurate his first three seasons at Georgia Tech.",weakness,technique,"Mixed: Starts with positives, but inaccuracy is the main point."
+41,2019,CB,He's not a ball-hawk or natural pass-catcher.,weakness,technique,
+42,2021,S,He reads the quarterback in underneath coverage.,strength,technique,
+43,2019,ILB,He gets engulfed and pushed around in a phone booth.,weakness,technique,
+44,2021,DE,Kaindoh was a four-year player at Florida State.,neutral,other,
+45,2020,C,"Shackelford, a true senior in 2019, was a four-year starter.",neutral,production,
+46,2016,WR,Robinson is an underclassmen that could have used another year of experience and polish his route running skills.,weakness,technique,
+47,2017,OT,Seaton is an interesting small-school prospect who has athletic limitations and might need to kick inside to guard despite having very good length.,weakness,projection,"Mixed: interesting prospect, but limitations are the main point. Also touches on size (length)."
+48,2016,TE,Hemingway is a raw but athletic player with developmental upside.,strength,athleticism,Also covers projection (developmental upside)
+49,2021,DE,He chases the run and the quarterback with good effort.,strength,athleticism,
+50,2017,OLB,He's a hard worker and team first player who played through a serious wrist injury before undergoing season-ending surgery last year.,weakness,character,"Mixed: work ethic is a strength, but wrist injury is the main point; also touches on injury category"
+51,2017,WR,"His 40 (4.42), 10-yard split (1.54), three-cone time (6.73) and broad jump (10'3') are all excellent results for a receiver.",strength,athleticism,
+52,2019,ILB,He has above-average stopping power but is an erratic tackler who lunges and gets into trouble when his angles aren't sound.,weakness,technique,Mixed (stopping power); also touches on athleticism (angles)
+53,2021,OG,"He's wide with enough physical ability to stay in front of his assignment when his technique is sound and he fights, but his footwork is inconsistent.",weakness,technique,Mixed (physical ability); also touches on size and athleticism
+54,2018,OG,Jones-Smith suffered a traumatic leg injury that forced him to miss the 2015 season and he started just one game in 2016.,weakness,injury,
+55,2017,DT,A redshirt senior Ogunjobi (Oh-ghun-JOE-bee) is a four-year starter who recorded 28 tackles-for-loss over the past two seasons.,neutral,production,
+56,2019,OT,His arm length is a concern and he struggles to sustain at times.,weakness,technique,
+57,2017,DT,"He started 23 of 26 games played his final two years (2015-16), racking up 83 tackles, 23.5 TFL and 12.5 sacks.",strength,production,
+58,2017,DE,"The son of former Oklahoma running back Weldon Ledbetter and cousin of former Titans receiver Isaac Byrd, Jeremiah Ledbetter is a redshirt senior and JUCO transfer who started 25 of the 26 games he played in at Arkansas.",neutral,production,
+59,2016,WR,He's a raw slot receiver with the ability to create with the ball in his hands.,strength,technique,"Mixed: 'raw' is a weakness, but 'ability to create' is a strength."
+60,2020,OG,His footwork is inconsistent and he gets overwhelmed at times.,weakness,technique,
+61,2021,OLB,"Bradley-King is light but plays with good pad level, shoots his hands inside and has the upper-body strength to stack blockers.",strength,technique,"Mixed: 'light' is a size concern, but the sentence focuses on technique and strength"
+62,2020,OT,"He's not a powerful drive blocker, and he lacks ideal foot speed for a zone-heavy scheme.",weakness,technique,Also touches on projection/scheme fit
+63,2019,DT,He has the talent to emerge as a productive NFL contributor but only if his football character and work ethic improve.,weakness,character,"Mixed: talent is acknowledged, but the main point is the need for character/work ethic improvement."
+64,2019,DT,Willis over-utilizes the arm-over move and will need to develop a better array of pass-rush moves in the NFL.,weakness,technique,
+65,2021,QB,"His ability to throw receivers open also stands out, as Wilson shows above-average touch against zone looks.",strength,technique,
+66,2020,OT,Stepaniak is a redshirt senior and two-year starter at right guard.,neutral,production,
+67,2017,ILB,"Boulware has good short-area quickness, excellent instincts and plays with a high motor.",strength,athleticism,
+68,2021,RB,"He's still developing as a route runner, but he has the quickness and agility to create separation, he has soft hands, and he transitions very quickly upfield.",weakness,technique,"Mixed: route running development needed, but also has quickness/agility (athleticism) and soft hands (technique)"
+69,2016,CB,Raised in a supportive and disciplined 2-parent home.,strength,character,
+70,2018,OLB,"He possesses a unique blend of length (34 ½), height, weight and top-end speed.",strength,athleticism,Also covers size.
+71,2016,CB,Elliott also comes with some off the field baggage (Arrested for unlawful sexual contact and two counts of second degree criminal trespassing in an on campus sorority as a freshman in 2012).,weakness,character,
+72,2018,OLB,He will likely get a chance as a late-round pick to be a back-end-of-the-roster type who contributes on special teams and carves out a niche as a situational pass-rusher.,strength,projection,
+73,2017,OT,But he has the length and enough movement skills to be molded into a starting tackle or guard in the NFL.,strength,projection,Touches on size (length) and athleticism (movement skills)
+74,2016,WR,He failed to deliver vs. top competition (9-136-0 vs.,weakness,production,
+75,2021,OLB,He could develop into a starting outside linebacker in time.,strength,projection,
+76,2019,OG,McGovern grades out as a backup interior offensive lineman in the NFL.,weakness,projection,
+77,2016,S,He rewarded Illinois for its faith in him by breaking out for 140 tackles and he was named a team captain last year.,strength,production,Also character (team captain)
+78,2020,RB,"He's a big back with the power, balance and determination to regularly pick up yards after first contact.",strength,athleticism,Also touches on size/power
+79,2021,CB,Phillips is a tall corner with some upside in press coverage.,strength,size,Touches on projection (upside)
+80,2017,CB,"Awuzie has outstanding personal and football character, and he is one of the hardest working players in the Colorado program.",strength,character,
+81,2019,OLB,"Holcomb is a slightly undersized linebacker with below-average length, excellent top-end speed and very good athletic ability.",weakness,size,"Mixed: size is the primary concern, but also mentions athleticism"
+82,2017,DT,He primarily lined up at nose tackle on tape and could play there in a one-gap scheme but he projects best at DT.,neutral,projection,
+83,2020,WR,He runs hard and flashes the ability to break tackles after the catch.,strength,athleticism,
+84,2021,OT,Fries is a versatile offensive lineman who gets into position and battles his assignments to stalemates.,strength,technique,
+85,2021,OLB,He closes well chasing from the backside.,strength,athleticism,
+86,2020,RB,"He has a short, squatty build with very quick feet, and he shows great burst toandthrough the hole.",strength,athleticism,Also covers size
+87,2020,WR,Southern Miss sat him for the first two games of the 2019 season for undisclosed reasons.,weakness,character,"Could also be injury related, but undisclosed reasons lean towards character."
+88,2017,OG,A true junior and two-year starter Sharpe started 26 games at left tackle for the Gators over the past two seasons and his size is intriguing.,neutral,size,
+89,2016,OLB,He didn't crack the starting lineup until 2015.,neutral,production,
+90,2020,CB,"And he is physical in coverage, at his best in press-man.",strength,technique,
+91,2019,QB,He frequently throws off-balance and has a bad habit of falling off his downfield throws.,weakness,technique,
+92,2021,RB,He has good burst through the hole and doesn't need much of a seam.,strength,athleticism,
+93,2020,OG,He anchors well in pass pro.,strength,technique,
+94,2018,CB,"A willing defender in run support, Davis has the size, length, speed and toughness to eventually develop into a starting NFL corner in a press-man heavy scheme.",strength,projection,"Touches on size, athleticism, and technique (toughness in run support)"
+95,2019,OT,Little's inconsistent finishing ability and lack of toughness are concerning.,weakness,technique,Also touches on character (toughness)
+96,2020,C,He's an adequate zone blocker who fights to sustain once in position.,neutral,technique,
+97,2016,DT,"On the other, his tape is impressive, there aren't many players at his size that move as well as he does, and it's worth noting that he was named a permanent team captain at the end of the 2015 season.",strength,athleticism,"Mixed: acknowledges a negative, but highlights athleticism and leadership (character)"
+98,2016,OG,"He's not a great fit at tackle, due to a lack of overall athleticism confirmed by poor test results (5.22 short-shuttle is well below the red flag line of 4.82).",weakness,athleticism,
+99,2020,QB,"He has excellent poise under pressure, as the moment is never too big for him, and he bounces back from mistakes.",strength,character,
+100,2019,ILB,"There's room for improvement when it comes to getting off blocks, plus he occasionally gets overwhelmed between the tackles.",weakness,technique,Also touches on athleticism (getting off blocks)
