@@ -11,5 +11,6 @@ python prep.py data out/reports.csv                       # Step 1: clean and jo
 python analyze.py out/reports.csv out/results.json         # Step 2: main results
 python extra.py out/results_drafted.csv out/results_theta.csv out/reports.csv out/extra.json  # Step 3
 python figures.py out/results.json out                     # Step 4: figures
+python sample_sentences.py out/reports.csv out/sentences_to_label.csv  # Step 5a: labeling sample
 python label_agreement.py                                  # Step 5: LLM labeling check
 python tuning.py out/reports.csv out/results_drafted.csv out/tuning.json  # Step 6: Appendix A
