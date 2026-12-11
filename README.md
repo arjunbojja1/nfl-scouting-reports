@@ -18,3 +18,6 @@ bash run_all.sh
 - `analyze.py`: descriptive stats, TF-IDF prediction models, weighted log-odds (Monroe et al., 2008), 10-topic LDA
 - `extra.py`: word-embedding models, hit-threshold robustness, controlled regressions with Benjamini-Hochberg correction, within-position log-odds
 - `figures.py`: figures used in the paper
+- `label_agreement.py`: agreement between my hand labels and the LLM labels on 100 sampled sentences (percent agreement, Cohen's kappa)
+- `tuning.py`: regularization sensitivity, nested CV for C, ridge alpha, and LDA perplexity for 5 to 20 topics (Appendix A)
+- `labels/`: `human_labels.csv` (my labels and notes) and `llm_labels.csv` (LLM labels, same codebook)
